@@ -1,11 +1,146 @@
 // Load data from JSON
 let portfolioData = {}
+let currentLang = localStorage.getItem("portfolioLang") || "en"
 
-// Fetch data from JSON file
-async function loadData() {
+const uiTranslations = {
+  en: {
+    exp_subtitle: "My professional internship, organizational, and committee involvement",
+    exp_intern_title: "Internship Experience",
+    nav_home: "Home",
+    nav_about: "About",
+    nav_resume: "Resume",
+    nav_experience: "Experience",
+    nav_certifications: "Certifications",
+    nav_projects: "Projects",
+    nav_reflections: "Reflections",
+    nav_contact: "Contact",
+    btn_view_work: "View My Work",
+    btn_get_in_touch: "Get in Touch",
+    scroll_down: "Scroll Down",
+    about_title: "About Me",
+    about_greeting: "Hi, I'm",
+    label_major: "Major:",
+    label_university: "University:",
+    label_location: "Location:",
+    label_interests: "Interests",
+    label_goals: "Goals",
+    btn_watch_video: "Watch My Introduction Video",
+    btn_connect_linkedin: "Connect on LinkedIn",
+    resume_title: "Resume / CV",
+    resume_intro: "Download or view my complete resume below. It includes my education, skills, experience, and achievements.",
+    btn_download_pdf: "Download PDF",
+    exp_title: "Experience",
+    exp_subtitle: "My involvement in organizations and committee activities",
+    exp_org_title: "Organizational Experience",
+    exp_comm_title: "Committee Experience",
+    cert_title: "Certifications & Training",
+    cert_subtitle: "Professional certifications and training programs completed",
+    skills_title: "Skills",
+    soft_skills_title: "Soft Skills",
+    hard_skills_title: "Hard Skills",
+    achievements_title: "Achievements",
+    projects_title: "Projects & Works",
+    projects_subtitle: "A showcase of my academic and personal projects at Universitas Airlangga",
+    view_details: "View Details →",
+    modal_tech: "Technologies Used",
+    modal_features: "Key Features",
+    modal_demo: "View Demo",
+    modal_code: "View Code",
+    modal_drive: "View on Drive",
+    reflections_title: "Reflections",
+    reflection_journey_title: "My Learning Journey",
+    reflection_challenges_title: "Key Challenges",
+    reflection_highlights_title: "Proudest Moments",
+    reflection_aspirations_title: "Future Aspirations",
+    contact_title: "Get In Touch",
+    contact_subtitle: "Feel free to reach out for collaborations, opportunities, or just to say hi!",
+    social_title: "Connect With Me",
+    footer_text: "Crafted with care for Universitas Airlangga.",
+    footer_sub: "Midterm Project - Informatics Engineering"
+  },
+  id: {
+    exp_subtitle: "Pengalaman magang profesional serta keterlibatan organisasi dan kepanitiaan",
+    exp_intern_title: "Pengalaman Magang / PKL",
+    nav_home: "Beranda",
+    nav_about: "Tentang",
+    nav_resume: "CV / Resume",
+    nav_experience: "Pengalaman",
+    nav_certifications: "Sertifikasi",
+    nav_projects: "Proyek",
+    nav_reflections: "Refleksi",
+    nav_contact: "Kontak",
+    btn_view_work: "Lihat Karya Saya",
+    btn_get_in_touch: "Hubungi Saya",
+    scroll_down: "Gulir ke Bawah",
+    about_title: "Tentang Saya",
+    about_greeting: "Halo, Saya",
+    label_major: "Program Studi:",
+    label_university: "Universitas:",
+    label_location: "Lokasi:",
+    label_interests: "Minat",
+    label_goals: "Tujuan",
+    btn_watch_video: "Tonton Video Perkenalan Saya",
+    btn_connect_linkedin: "Terhubung di LinkedIn",
+    resume_title: "Resume / CV",
+    resume_intro: "Unduh atau lihat CV lengkap saya di bawah ini. Mencakup pendidikan, keahlian, pengalaman, dan pencapaian.",
+    btn_download_pdf: "Unduh PDF",
+    exp_title: "Pengalaman",
+    exp_subtitle: "Keterlibatan saya dalam kegiatan organisasi dan kepanitiaan",
+    exp_org_title: "Pengalaman Organisasi",
+    exp_comm_title: "Pengalaman Kepanitiaan",
+    cert_title: "Sertifikasi & Pelatihan",
+    cert_subtitle: "Sertifikasi profesional dan program pelatihan yang telah diselesaikan",
+    skills_title: "Keahlian",
+    soft_skills_title: "Soft Skills",
+    hard_skills_title: "Hard Skills",
+    achievements_title: "Pencapaian",
+    projects_title: "Proyek & Karya",
+    projects_subtitle: "Kumpulan proyek akademik dan pribadi saya selama di Universitas Airlangga",
+    view_details: "Lihat Detail →",
+    modal_tech: "Teknologi yang Digunakan",
+    modal_features: "Fitur Utama",
+    modal_demo: "Lihat Demo",
+    modal_code: "Lihat Kode",
+    modal_drive: "Lihat di Drive",
+    reflections_title: "Refleksi",
+    reflection_journey_title: "Perjalanan Belajar Saya",
+    reflection_challenges_title: "Tantangan Utama",
+    reflection_highlights_title: "Momen Paling Membanggakan",
+    reflection_aspirations_title: "Aspirasi Masa Depan",
+    contact_title: "Hubungi Saya",
+    contact_subtitle: "Jangan ragu untuk menghubungi saya untuk kolaborasi, peluang kerja, atau sekadar menyapa!",
+    social_title: "Terhubung Dengan Saya",
+    footer_text: "Dibuat dengan sepenuh hati untuk Universitas Airlangga.",
+    footer_sub: "Proyek Ujian Tengah Semester - Teknik Informatika"
+  }
+}
+
+// Apply static UI translations
+function applyStaticTranslations(lang) {
+  const dict = uiTranslations[lang] || uiTranslations.en
+  document.documentElement.lang = lang
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n")
+    if (dict[key]) {
+      el.textContent = dict[key]
+    }
+  })
+
+  const langBtn = document.getElementById("langToggle")
+  if (langBtn) {
+    langBtn.textContent = lang === "en" ? "ID" : "EN"
+    langBtn.title = lang === "en" ? "Ganti ke Bahasa Indonesia" : "Switch to English"
+  }
+}
+
+// Fetch data from JSON file based on language
+async function loadData(lang = currentLang) {
+  const fileName = lang === "id" ? "data-id.json" : "data.json"
   try {
-    const response = await fetch("data.json")
+    const response = await fetch(fileName)
+    if (!response.ok) throw new Error(`Failed to load ${fileName}`)
     portfolioData = await response.json()
+    applyStaticTranslations(lang)
     populateContent()
     initScrollAnimations()
   } catch (error) {
@@ -56,149 +191,21 @@ function setDefaultData() {
       aspirations:
         "I aim to continue growing as a developer, contribute to meaningful open-source projects, and eventually build technology solutions that positively impact my community.",
     },
-    projects: [
-      {
-        id: 1,
-        title: ".feastion - Online Clothing Store (UAS UI)",
-        description:
-          "An e-commerce website for buying and selling clothes with catalog, shopping cart, and checkout features.",
-        image: "img/uas ui.jpg",
-        tags: ["HTML", "CSS", "JavaScript"],
-        fullDescription:
-          "Developed as a final project for the User Interface (UI) course. This website is designed to help users browse, select, and purchase clothing online. It provides product catalog, product detail pages, shopping cart, and checkout simulation. On the admin side, products can be managed through a simple dashboard.",
-        technologies: ["HTML", "CSS", "JavaScript", "LocalStorage"],
-        features: [
-          "Product catalog with categories",
-          "Product detail page",
-          "Shopping cart with automatic calculation",
-          "Checkout form and payment simulation",
-          "Admin dashboard for product management",
-        ],
-        links: {
-          demo: "https://festianaramaya.github.io/UI_UAS/",
-          github: "https://github.com/festianaramaya/UI_UAS",
-        },
-      },
-      {
-        id: 2,
-        title: "Meowsome - Cat Lovers Website (UTS UI)",
-        description:
-          "A website dedicated to cat lovers, featuring product collections, care guides, blogs, and community interaction.",
-        image: "img/uts ui.jpg",
-        tags: ["HTML", "CSS", "JavaScript"],
-        fullDescription:
-          "Developed as a midterm project (UTS) for the User Interface (UI) course. This website is designed for cat enthusiasts to explore collections of cat products, read care guides, enjoy fun cat blogs, and interact with the community. The goal is to provide a delightful and informative platform for cat lovers.",
-        technologies: ["HTML", "CSS", "JavaScript"],
-        features: [
-          "Cat product collections",
-          "Cat care guides and tips",
-          "Interactive blog posts about cats",
-          "Community testimonial section",
-          "Responsive design for various devices",
-        ],
-        links: {
-          demo: "https://festianaramaya.github.io/UI-UTS/",
-          github: "https://github.com/festianaramaya/UI-UTS",
-        },
-      },
-      {
-        id: 3,
-        title: "K3Care - Occupational Safety & Health (Mobile App)",
-        description:
-          "A mobile application for workplace safety reporting, work hour reminders, and labor law regulations.",
-        image: "img/k3care.jpg",
-        tags: ["Flutter", "Dart", "Mobile App"],
-        fullDescription:
-          "Developed as a mobile application project focused on occupational safety and health (K3). The app provides workers with tools to report workplace incidents, receive reminders for work and rest hours, and access labor law regulations. Built using Flutter and Dart, the app supports both Android and iOS platforms.",
-        technologies: ["Flutter", "Dart", "Firebase"],
-        features: [
-          "Workplace incident reporting system",
-          "Work hour and break time reminders",
-          "Access to labor law and safety regulations",
-          "Cross-platform support (Android & iOS)",
-          "Simple and user-friendly interface",
-        ],
-        links: {
-          github: "https://github.com/festianaramaya/K3Care",
-        },
-      },
-      {
-        id: 4,
-        title: "OurCity - Regional Reporting Website (Framework)",
-        description: "A web-based platform for reporting and monitoring regional issues and development progress.",
-        image: "img/ourcity.jpg",
-        tags: ["CSS", "Pug", "JavaScript", "SCSS", "PHP", "Blade"],
-        fullDescription:
-          "Developed as a collaborative group project, OurCity is a web-based reporting platform that enables citizens to report regional issues directly on an interactive map, such as damaged infrastructure (e.g., broken bridges, potholes). Administrators can submit project updates to inform the public about ongoing or completed regional development and repairs. The system enhances transparency and community participation in regional development.",
-        technologies: ["CSS", "Pug", "JavaScript", "SCSS", "PHP", "Blade"],
-        features: [
-          "User report submission with map integration",
-          "Photo and description upload for incidents",
-          "Admin project progress updates",
-          "Interactive map to visualize reports and projects",
-          "Multi-role access (User & Admin)",
-        ],
-        links: {
-          github: "https://github.com/diandrameilaa/ourcity",
-        },
-      },
-      {
-        id: 5,
-        title: "Personal Portfolio Website (English Midterm Exam)",
-        description: "A modern personal portfolio website showcasing my background, skills, and achievements.",
-        image: "/portfolio-website.png",
-        tags: ["HTML", "CSS", "JavaScript"],
-        fullDescription:
-          "Developed a responsive personal portfolio website to present my professional journey, projects, and certifications. The design emphasizes clarity and simplicity, combining aesthetic visuals with smooth navigation for a professional online presence.",
-        technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "GitHub Pages"],
-        features: [
-          "Responsive design for all devices",
-          "Interactive navigation menu",
-          "Project showcase with detailed descriptions",
-          "Certification and resume sections",
-          "Contact form with social media links",
-        ],
-        links: {
-          demo: "https://example.com/portfolio", // ganti dengan link demo portfoliomu
-          github: "https://github.com/festianaramaya/Portfolio",
-        },
-      },
-    ],
-
-    organizations: [
-      {
-        name: "Organization A",
-        period: "2018 - 2020",
-        role: "Member",
-        description: "Participated in various projects and events.",
-      },
-    ],
-    committees: [
-      {
-        event: "Event X",
-        period: "2021",
-        role: "Organizer",
-      },
-    ],
-    certifications: [
-      {
-        name: "Certification Y",
-        issuer: "Issuer Z",
-        year: "2022",
-      },
-    ],
-    skills: {
-      soft: ["Communication", "Teamwork", "Problem Solving"],
-      hard: ["JavaScript", "React", "Node.js"],
-    },
-    achievements: ["Achievement 1", "Achievement 2"],
+    projects: [],
+    organizations: [],
+    committees: [],
+    certifications: [],
+    skills: { soft: [], hard: [] },
+    achievements: [],
   }
+  applyStaticTranslations(currentLang)
   populateContent()
 }
 
 // Populate content from data
 function populateContent() {
   const data = portfolioData
+  const dict = uiTranslations[currentLang] || uiTranslations.en
 
   // Home section
   document.getElementById("homeTitle").textContent = data.home.welcome
@@ -206,7 +213,7 @@ function populateContent() {
   document.getElementById("homeQuote").textContent = data.home.quote
 
   // About section
-  document.getElementById("aboutName").textContent = `Hi, I'm ${data.personal.name}`
+  document.getElementById("aboutName").textContent = `${dict.about_greeting} ${data.personal.name}`
   document.getElementById("aboutMajor").textContent = data.personal.major
   document.getElementById("aboutLocation").textContent = data.personal.location
   document.getElementById("aboutBio").textContent = data.about.bio
@@ -245,6 +252,11 @@ function populateContent() {
       e.preventDefault()
       alert("Please add your resume PDF file to the public folder and update the resumePdf field in data.json")
     }
+  }
+
+  // Internships
+  if (data.internships) {
+    renderInternships(data.internships)
   }
 
   // Organizations
@@ -292,8 +304,32 @@ function populateContent() {
   renderProjects(data.projects)
 }
 
+// Render internships
+function renderInternships(internships) {
+  const internshipsList = document.getElementById("internshipsList")
+  if (!internshipsList) return
+  internshipsList.innerHTML = internships
+    .map(
+      (intern) => `
+        <div class="timeline-item fade-in">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+              <div class="timeline-header">
+                  <h3>${intern.company}</h3>
+                  <span class="timeline-period">${intern.period}</span>
+              </div>
+              <p class="timeline-role">${intern.role}</p>
+              <p class="timeline-description">${intern.description}</p>
+          </div>
+        </div>
+      `,
+    )
+    .join("")
+}
+
 // Render projects
 function renderProjects(projects) {
+  const dict = uiTranslations[currentLang] || uiTranslations.en
   const projectsGrid = document.getElementById("projectsGrid")
   projectsGrid.innerHTML = projects
     .map(
@@ -307,7 +343,7 @@ function renderProjects(projects) {
                     ${project.tags.map((tag) => `<span class="project-tag">${tag}</span>`).join("")}
                 </div>
                 <div class="project-links">
-                    <span class="project-link">View Details →</span>
+                    <span class="project-link">${dict.view_details}</span>
                 </div>
             </div>
         </div>
@@ -320,6 +356,7 @@ function renderProjects(projects) {
 function openProjectModal(projectId) {
   const project = portfolioData.projects.find((p) => p.id === projectId)
   if (!project) return
+  const dict = uiTranslations[currentLang] || uiTranslations.en
 
   const modalBody = document.getElementById("modalBody")
   modalBody.innerHTML = `
@@ -331,22 +368,22 @@ function openProjectModal(projectId) {
         <p class="modal-description">${project.fullDescription}</p>
         <div class="modal-details">
             <div class="modal-detail-item">
-                <h4>Technologies Used</h4>
+                <h4>${dict.modal_tech}</h4>
                 <div class="interests-tags">
                     ${project.technologies.map((tech) => `<span class="tag">${tech}</span>`).join("")}
                 </div>
             </div>
             <div class="modal-detail-item">
-                <h4>Key Features</h4>
+                <h4>${dict.modal_features}</h4>
                 <ul>
                     ${project.features.map((feature) => `<li>${feature}</li>`).join("")}
                 </ul>
             </div>
         </div>
         <div class="modal-links">
-            ${project.links.demo ? `<a href="${project.links.demo}" class="btn btn-primary" target="_blank">View Demo</a>` : ""}
-            ${project.links.github ? `<a href="${project.links.github}" class="btn btn-secondary" target="_blank">View Code</a>` : ""}
-            ${project.links.drive ? `<a href="${project.links.drive}" class="btn btn-secondary" target="_blank">View on Drive</a>` : ""}
+            ${project.links.demo && project.links.demo !== "#" ? `<a href="${project.links.demo}" class="btn btn-primary" target="_blank">${dict.modal_demo}</a>` : ""}
+            ${project.links.github && project.links.github !== "#" ? `<a href="${project.links.github}" class="btn btn-secondary" target="_blank">${dict.modal_code}</a>` : ""}
+            ${project.links.drive ? `<a href="${project.links.drive}" class="btn btn-secondary" target="_blank">${dict.modal_drive}</a>` : ""}
         </div>
     `
 
@@ -399,6 +436,16 @@ navLinks.forEach((link) => {
     navToggle.classList.remove("active")
   })
 })
+
+// Language toggle event listener
+const langToggleBtn = document.getElementById("langToggle")
+if (langToggleBtn) {
+  langToggleBtn.addEventListener("click", () => {
+    currentLang = currentLang === "en" ? "id" : "en"
+    localStorage.setItem("portfolioLang", currentLang)
+    loadData(currentLang)
+  })
+}
 
 // Update active nav link based on scroll position
 function updateActiveNavLink() {
@@ -582,5 +629,5 @@ function initScrollAnimations() {
 
 // Initialize
 document.addEventListener("DOMContentLoaded", () => {
-  loadData()
+  loadData(currentLang)
 })

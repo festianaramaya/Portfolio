@@ -4,7 +4,7 @@
     "title": "Informatics Engineering Student",
     "major": "D-IV Informatics Engineering",
     "university": "Universitas Airlangga - Vocational Faculty",
-    "location": "Gubeng Kertajaya 9C",
+    "location": "Gubeng Kertajaya XIIC",
     "email": "festianaramaya@gmail.com",
     "phone": "088217803188",
     "whatsapp": "https://wa.me/6288217803188",
@@ -22,11 +22,19 @@
   },
   "about": {
     "bio": "I am an Informatics Engineering student with a strong interest in software development and data analysis. I have experience with programming languages such as PHP, HTML, and CSS, and exposure to both front-end and back-end development. Through organizational and committee involvement, I have developed project management, teamwork, and analytical skills that support my academic and professional growth.",
-    "interests": ["Web Development", "Data Analysis", "Software Development", "Project Management"],
+    "interests": [
+      "Full-Stack Web Development",
+      "Mobile App Development",
+      "UI/UX Design",
+      "Data Analysis & Machine Learning",
+      "GIS & Workflow Automation",
+      "Project Management"
+    ],
     "goals": [
-      "Become a full-stack developer",
-      "Contribute to open-source projects",
-      "Build products that solve real-world problems"
+      "Become a versatile full-stack & mobile developer",
+      "Build intelligent, AI-driven, and automated software solutions",
+      "Design intuitive, accessible, and user-centered digital experiences",
+      "Develop technology products that solve real-world operational problems"
     ]
   },
   "education": [
@@ -42,10 +50,42 @@
       "period": "2020 - 2023"
     }
   ],
-  "skills": {
-    "soft": ["Time management", "Teamwork", "Project management", "Analytical Thinking"],
-    "hard": ["PHP", "SQL", "Laravel", "MySQL", "Figma", "Linux", "MS Word", "HTML", "CSS"]
+
+"skills": {
+    "soft": [
+      "Time Management",
+      "Teamwork & Collaboration",
+      "Project Management",
+      "Analytical Thinking",
+      "Problem Solving",
+      "Cross-Functional Communication",
+      "Adaptability"
+    ],
+    "hard": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML5",
+      "CSS3",
+      "PHP",
+      "Laravel",
+      "Flutter",
+      "Dart",
+      "Python",
+      "Golang",
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Git & GitHub",
+      "Figma",
+      "Linux",
+      "GIS / KML & AutoCAD DXF",
+      "Cloudflare Workers & Pages"
+    ]
   },
+
   "achievements": ["Top 9 Finalist – FORPIS PMI East Java Coordinator Candidate (2022)"],
   "certifications": [
     {
@@ -54,18 +94,26 @@
       "year": "2025"
     }
   ],
+  "internships": [
+  {
+    "company": "PT Telkom Akses",
+    "role": "Software & GIS Engineering Intern (Survey Drawing & Inventory Unit)",
+    "period": "August - November 2026",
+    "description": "Developed internal geospatial and CAD automation tools including the Tagging Maps feature on the Valora web platform, the frontend for a KML-to-DXF Converter desktop application, and an automated Replace ODP Folder module to standardize telecommunications asset data."
+  }
+],
   "organizations": [
     {
       "name": "UKM Bulutangkis Unair",
       "role": "Staff of Coaching Division",
-      "period": "January 2024 - Present",
+      "period": "January - December 2024",
       "description": "Supported development of student sports activities.",
       "link": "https://www.instagram.com/p/DKrsX3vzlLl/?img_index=1"
     },
     {
       "name": "Hima D4 Informatics Engineering, Universitas Airlangga",
       "role": "Secretary of Education Department",
-      "period": "February 2024 - Present",
+      "period": "February - December 2024",
       "description": "Supported administration and permits within the organization.",
       "link": "https://www.instagram.com/p/DHVntp0yOVW/?img_index=3"
     },
@@ -105,9 +153,15 @@
   ],
   "committees": [
     {
+      "event": "Rektor Cup 2025",
+      "role": "Event Division Staff",
+      "period": "November 2025",
+      "link": "https://www.instagram.com/s/aGlnaGxpZ2h0OjE3ODUxNTY4ODIzNTk1Njc5?story_media_id=3755545034721781142_1948917134&dmpr=eG5rZWVqYzVxaDV4"
+    },
+    {
       "event": "Unair Open 2025",
       "role": "Secretariat Coordinator",
-      "period": "July 2025 - Present",
+      "period": "July - October 2025",
       "link": "https://www.instagram.com/p/DPG7_UlEo_Z/?img_index=1"
     },
     {
@@ -190,14 +244,74 @@
       "link": "https://www.instagram.com/p/C0UXO_3Jgvl/"
     }
   ],
+
   "reflections": {
-    "journey": "My time at Universitas Airlangga has been transformative. From learning the fundamentals of programming to building complex applications, each project has taught me valuable lessons about problem-solving, teamwork, and perseverance. The challenges I've faced have shaped me into a more resilient and creative thinker.",
-    "challenges": "Balancing multiple projects while maintaining academic excellence, learning new technologies independently, and collaborating effectively in team environments.",
-    "highlights": "Successfully deploying my first full-stack application, presenting at university tech events, and mentoring junior students in programming fundamentals.",
-    "aspirations": "I aim to continue growing as a developer, contribute to meaningful open-source projects, and eventually build technology solutions that positively impact my community."
+    "journey": "My journey in Informatics Engineering at Universitas Airlangga has evolved from learning fundamental web interfaces to engineering real-world software solutions. Starting with academic projects in UI/UX, mobile development (K3Care), and civic reporting platforms (OurCity), my skills expanded significantly during my internship at PT Telkom Akses. There, I translated complex operational workflows into automated geospatial and CAD tools, alongside crafting interactive, custom-designed web experiences like animated digital invitations.",
+    "challenges": "Adapting quickly to unfamiliar domains—such as processing spatial KML data and AutoCAD DXF layers—while balancing academic coursework, organizational responsibilities, and strict deployment timelines.",
+    "highlights": "Successfully delivering internal engineering tools at PT Telkom Akses (Valora Tagging Maps, KML-to-DXF Converter, and Replace ODP Folder) that streamlined field asset documentation, as well as building and deploying responsive, bilingual web applications from scratch.",
+    "aspirations": "I aim to grow into a well-rounded software engineer capable of bridging intuitive user interfaces with intelligent, automated back-end systems—creating reliable digital products that solve practical problems for both businesses and everyday users."
   },
 
   "projects": [
+    {
+      "id": 6,
+      "title": "PT Telkom Akses - VALORA (Internship)",
+      "description": "A suite of web and desktop tools developed during my internship at PT Telkom Akses (SDI Unit) to streamline geospatial asset mapping, CAD conversion, and ODP data standardization.",
+      "image": "img/valora.jpg",
+      "tags": ["TypeScript", "React", "Node.js", "GIS / CAD"],
+      "fullDescription": "Developed during a 4-month internship in the Survey Drawing and Inventory (SDI) unit at PT Telkom Akses. I contributed to building three internal engineering solutions to automate spatial data workflows and telecommunications asset documentation: developing the Tagging Maps feature on the Valora web platform, building the frontend for a standalone KML to DXF Converter desktop application, and independently engineering the Replace ODP Folder automation module.",
+      "technologies": ["TypeScript", "React", "Node.js", "Express", "KML / GIS", "AutoCAD DXF"],
+      "features": [
+        "Valora (Tagging Maps): Interactive KML-based coordinate and port capacity tagging for field assets (ODP, ODC, Poles, and Homepass)",
+        "KML to DXF Converter: Frontend development for a desktop app converting spatial survey data into AutoCAD DXF layers for As-Built Drawing (ABD)",
+        "Replace ODP Folder: Full-stack automation tool using recursive traversal to standardize ODP placemark naming conventions",
+        "Geospatial verification and asset labeling workflows for telecommunications infrastructure"
+      ],
+      "links": {
+        "demo": "#",
+        "github": "#"
+      }
+    },
+    {
+      "id": 8,
+      "title": "The Wedding of Rinto & Salsa - Digital Wedding Invitation",
+      "description": "A responsive, split-screen animated digital wedding invitation website featuring bilingual support, background music controls, and interactive event details.",
+      "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fwedding-of-salsa-rinto.amateur-wo.workers.dev?w=800&h=600",
+      "tags": ["HTML", "CSS", "JavaScript", "UI/UX"],
+      "fullDescription": "Designed and developed a custom animated digital wedding invitation web application for 'The Wedding of Rinto & Salsa'. Built with a responsive split-screen layout for desktop and mobile views, the website provides guests with an interactive experience including an animated cover screen, background music toggle, bilingual language switcher (ID/EN), event countdown, venue map, digital gift details, and RSVP confirmation.",
+      "technologies": ["HTML5", "CSS3", "JavaScript", "Cloudflare Workers"],
+      "features": [
+        "Responsive split-screen layout optimized for both desktop and mobile devices",
+        "Interactive opening cover ('Buka Undangan') with smooth entrance animations",
+        "Built-in background music player control and quick navigation menu",
+        "Bilingual language switcher (Indonesian & English) for wider guest accessibility",
+        "Event schedule rundown, interactive venue map, digital gift info, and RSVP wishes"
+      ],
+      "links": {
+        "demo": "https://wedding-of-salsa-rinto.amateur-wo.workers.dev",
+        "github": "https://github.com/festianaramaya/wedding-of-salsa-rinto"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Personal Portfolio Website (English Midterm Exam)",
+      "description": "A modern and responsive personal portfolio website showcasing my experiences, projects, and achievements.",
+      "image": "img/english.jpg",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "fullDescription": "Developed a fully responsive personal portfolio website to present my background, experiences, and accomplishments in a professional and visually appealing way. The website features smooth navigation and a clean interface for an optimal user experience.",
+      "technologies": ["HTML", "CSS", "JavaScript", "Bootstrap", "GitHub Pages"],
+      "features": [
+        "Responsive design for desktop and mobile devices",
+        "Interactive navigation bar",
+        "About, Resume, Projects, and Contact sections",
+        "Smooth scrolling and modern animations",
+        "Integrated contact form and social media links"
+      ],
+      "links": {
+        "demo": "https://portfolio-festiana.pages.dev/",
+        "github": "https://github.com/festianaramaya/Portfolio"
+      }
+    },
     {
       "id": 1,
       "title": ".feastion - Online Clothing Store (UAS UI)",
@@ -274,26 +388,6 @@
       ],
       "links": {
         "github": "https://github.com/diandrameilaa/ourcity"
-      }
-    },
-    {
-      "id": 5,
-      "title": "Personal Portfolio Website (English Midterm Exam)",
-      "description": "A modern and responsive personal portfolio website showcasing my experiences, projects, and achievements.",
-      "image": "img/english.jpg",
-      "tags": ["HTML", "CSS", "JavaScript"],
-      "fullDescription": "Developed a fully responsive personal portfolio website to present my background, experiences, and accomplishments in a professional and visually appealing way. The website features smooth navigation and a clean interface for an optimal user experience.",
-      "technologies": ["HTML", "CSS", "JavaScript", "Bootstrap", "GitHub Pages"],
-      "features": [
-        "Responsive design for desktop and mobile devices",
-        "Interactive navigation bar",
-        "About, Resume, Projects, and Contact sections",
-        "Smooth scrolling and modern animations",
-        "Integrated contact form and social media links"
-      ],
-      "links": {
-        "demo": "https://example.com/portfolio",
-        "github": "https://github.com/festianaramaya/Portfolio"
       }
     }
   ]

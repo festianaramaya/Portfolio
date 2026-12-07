@@ -1,0 +1,394 @@
+{
+  "personal": {
+    "name": "Festiana Ramaya Putri",
+    "title": "Mahasiswa Teknik Informatika",
+    "major": "D-IV Teknik Informatika",
+    "university": "Universitas Airlangga - Fakultas Vokasi",
+    "location": "Gubeng Kertajaya XIIC",
+    "email": "festianaramaya@gmail.com",
+    "phone": "088217803188",
+    "whatsapp": "https://wa.me/6288217803188",
+    "linkedin": "https://www.linkedin.com/in/festiana-ramaya-putri-4b2940378/",
+    "github": "https://github.com/festianaramaya",
+    "instagram": "https://instagram.com/festiana.rp",
+    "twitter": "https://x.com/f3cti",
+    "videoIntro": "https://youtu.be/c4j1rT_aIFQ",
+    "resumePdf": "CV Festiana.pdf"
+  },
+  "home": {
+    "welcome": "Selamat Datang di Portofolio Saya",
+    "subtitle": "Kalau portofolio ini berhasil terbuka, saya sudah bangga.",
+    "quote": "Bukti nyata bahwa deadline menciptakan keajaiban."
+  },
+    "about": {
+    "bio": "Saya adalah mahasiswa Teknik Informatika dengan minat kuat di bidang pengembangan perangkat lunak dan analisis data. Saya berpengalaman menggunakan bahasa pemrograman seperti PHP, HTML, dan CSS, serta terbiasa dalam pengembangan front-end maupun back-end. Melalui keterlibatan aktif di organisasi dan kepanitiaan, saya mengasah kemampuan manajemen proyek, kerja tim, dan berpikir analitis untuk mendukung perkembangan akademik maupun profesional saya.",
+    "interests": [
+      "Pengembangan Web Full-Stack",
+      "Pengembangan Aplikasi Mobile",
+      "Desain UI/UX",
+      "Analisis Data & Machine Learning",
+      "GIS & Otomatisasi Alur Kerja",
+      "Manajemen Proyek"
+    ],
+    "goals": [
+      "Menjadi full-stack & mobile developer yang adaptif",
+      "Membangun solusi perangkat lunak cerdas berbasis AI dan otomatisasi",
+      "Merancang pengalaman digital yang intuitif dan berpusat pada pengguna",
+      "Mengembangkan produk teknologi yang menyelesaikan masalah operasional nyata"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Universitas Airlangga",
+      "degree": "D-IV Teknik Informatika",
+      "faculty": "Fakultas Vokasi",
+      "period": "Agustus 2023 - Sekarang"
+    },
+    {
+      "institution": "SMA N 1 Kertosono",
+      "degree": "Sekolah Menengah Atas",
+      "period": "2020 - 2023"
+    }
+  ],
+
+  "skills": {
+    "soft": [
+      "Manajemen Waktu",
+      "Kerja Sama & Kolaborasi Tim",
+      "Manajemen Proyek",
+      "Berpikir Analitis",
+      "Pemecahan Masalah",
+      "Komunikasi Lintas Divisi",
+      "Adaptabilitas"
+    ],
+    "hard": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "HTML5",
+      "CSS3",
+      "PHP",
+      "Laravel",
+      "Flutter",
+      "Dart",
+      "Python",
+      "Golang",
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Git & GitHub",
+      "Figma",
+      "Linux",
+      "GIS / KML & AutoCAD DXF",
+      "Cloudflare Workers & Pages"
+    ]
+  },
+
+  "achievements": ["Finalis 9 Besar – Calon Koordinator FORPIS PMI Jawa Timur (2022)"],
+  "certifications": [
+    {
+      "name": "Data Classification and Summarization Using IBM Granite",
+      "issuer": "IBM SkillsBuild",
+      "year": "2025"
+    }
+  ],
+  "internships": [
+  {
+    "company": "PT Telkom Akses",
+    "role": "Peserta Magang / PKL (Unit Survey Drawing & Inventory)",
+    "period": "Agustus - November 2026",
+    "description": "Mengembangkan perangkat lunak otomatisasi geospasial dan CAD internal meliputi fitur Tagging Maps pada platform web Valora, antarmuka aplikasi desktop KML-to-DXF Converter, serta modul otomatisasi Replace ODP Folder untuk standardisasi data aset telekomunikasi."
+  }
+],
+  "organizations": [
+    {
+      "name": "UKM Bulutangkis Unair",
+      "role": "Staf Divisi Kepelatihan",
+      "period": "Januari - Desember 2024",
+      "description": "Mendukung pengembangan kegiatan olahraga mahasiswa.",
+      "link": "https://www.instagram.com/p/DKrsX3vzlLl/?img_index=1"
+    },
+    {
+      "name": "Hima D4 Teknik Informatika, Universitas Airlangga",
+      "role": "Sekretaris Departemen Pendidikan",
+      "period": "Februari - Desember 2024",
+      "description": "Mendukung administrasi dan perizinan di dalam organisasi.",
+      "link": "https://www.instagram.com/p/DHVntp0yOVW/?img_index=3"
+    },
+    {
+      "name": "Hima D4 Teknik Informatika, Universitas Airlangga",
+      "role": "Staf Departemen Pendidikan",
+      "period": "Januari - Desember 2024",
+      "description": "Mengembangkan kegiatan ekstrakurikuler dan mengelola kompetisi mahasiswa.",
+      "link": "https://www.instagram.com/p/DFaISioSWrJ/?img_index=3"
+    },
+    {
+      "name": "Google Developer Student Club (GDSC) Unair",
+      "role": "Anggota",
+      "period": "Oktober 2023 - September 2024",
+      "description": "Mengeksplorasi dan mengembangkan peluang di bidang teknologi."
+    },
+    {
+      "name": "FORPIS PMI JATIM",
+      "role": "Anggota",
+      "period": "2021 - 2022",
+      "description": "Mendukung koordinasi program remaja PMI di tingkat kabupaten."
+    },
+    {
+      "name": "PMR WIRA SMAN 1 Kertosono",
+      "role": "Wakil Ketua",
+      "period": "2021",
+      "description": "Mendampingi ketua dan mengoordinasikan anggota sebagai ketua angkatan.",
+      "link": "https://www.instagram.com/p/CT_YygPvkwx/?img_index=4"
+    },
+    {
+      "name": "PMR WIRA SMAN 1 Kertosono",
+      "role": "Anggota",
+      "period": "2020",
+      "description": "Berkontribusi dalam kegiatan kemanusiaan di bidang kesehatan, donor darah, dan pertolongan pertama yang diselenggarakan PMI.",
+      "link": "https://www.instagram.com/p/CMHxgTYDArx/?img_index=3"
+    }
+  ],
+  "committees": [
+    {
+      "event": "Rektor Cup 2025",
+      "role": "Staf Divisi Acara",
+      "period": "November 2025",
+      "link": "https://www.instagram.com/s/aGlnaGxpZ2h0OjE3ODUxNTY4ODIzNTk1Njc5?story_media_id=3755545034721781142_1948917134&dmpr=eG5rZWVqYzVxaDV4"
+    },
+    {
+      "event": "Unair Open 2025",
+      "role": "Koordinator Kesekretariatan",
+      "period": "Juli - Oktober 2025",
+      "link": "https://www.instagram.com/p/DPG7_UlEo_Z/?img_index=1"
+    },
+    {
+      "event": "Panitia Duta Vokasi 2025",
+      "role": "Staf Divisi Sponsorship",
+      "period": "Mei - September 2025",
+      "link": "https://www.instagram.com/dutavokasiunair"
+    },
+    {
+      "event": "Vox Championship 2025",
+      "role": "Koordinator Lapangan & Staf Keamanan",
+      "period": "April - Juli 2025",
+      "link": "https://www.instagram.com/p/DJYavo8v8st/?img_index=4"
+    },
+    {
+      "event": "Pomprov Jatim III",
+      "role": "Staf Divisi Hakim Garis (Linesman)",
+      "period": "Juni 2025",
+      "link": "https://x.com/f3cti/status/1973770722989490261"
+    },
+    {
+      "event": "Airlangga Badminton Championship 2025",
+      "role": "Koordinator Kesekretariatan",
+      "period": "Maret - Mei 2025",
+      "link": "https://www.instagram.com/p/DKt5eIPviQK/?img_index=1"
+    },
+    {
+      "event": "Airlangga Convention 2.0",
+      "role": "Staf Liaison Officer (LO)",
+      "period": "Oktober 2024 - Februari 2025"
+    },
+    {
+      "event": "Upgrading dan Welcome Party UKMBT 2025",
+      "role": "Staf Divisi Acara",
+      "period": "Januari 2025"
+    },
+    {
+      "event": "Teknik Cup 2024",
+      "role": "Sekretaris",
+      "period": "September - Desember 2024",
+      "link": "https://www.instagram.com/p/DCbz-U3zdKO/?img_index=2"
+    },
+    {
+      "event": "Inisialisasi 2024",
+      "role": "Staf Divisi Medis",
+      "period": "September - November 2024"
+    },
+    {
+      "event": "Airlangga Championship 2024",
+      "role": "Staf Divisi Humas dan Perizinan",
+      "period": "Agustus - November 2024"
+    },
+    {
+      "event": "Teknovistavest 2024",
+      "role": "Staf Divisi Konsumsi",
+      "period": "Agustus - Oktober 2024",
+      "link": "https://www.instagram.com/p/C-FYIu7JUVH/?img_index=3"
+    },
+    {
+      "event": "Unair Open 2024",
+      "role": "Staf Divisi Hakim Garis (Linesman)",
+      "period": "Juli - Oktober 2024",
+      "link": "https://www.instagram.com/p/DAA3o9cpjRH/?img_index=1"
+    },
+    {
+      "event": "Studi Banding Vol 2",
+      "role": "Staf Divisi Acara",
+      "period": "Oktober 2024"
+    },
+    {
+      "event": "Teknik Informatika Sports League",
+      "role": "Koordinator Divisi Medis",
+      "period": "Januari - Februari 2024",
+      "link": "https://www.instagram.com/p/C3zMLQqJHrP/?img_index=2"
+    },
+    {
+      "event": "Pengabdian Masyarakat Fortschritte 2023",
+      "role": "Staf Divisi Acara",
+      "period": "Desember 2023",
+      "link": "https://www.instagram.com/p/C0UXO_3Jgvl/"
+    }
+  ],
+
+  "reflections": {
+    "journey": "Perjalanan belajar saya di Teknik Informatika Universitas Airlangga berkembang dari memahami dasar-dasar antarmuka web hingga merancang solusi perangkat lunak untuk kebutuhan nyata. Dimulai dari proyek akademik di bidang UI/UX, pengembangan aplikasi mobile (K3Care), dan platform pelaporan warga (OurCity), kemampuan teknis saya semakin terasah saat menjalani magang di PT Telkom Akses—di mana saya menerjemahkan alur kerja operasional menjadi alat otomatisasi geospasial dan CAD, sekaligus mengembangkan karya web interaktif seperti undangan pernikahan digital animatif.",
+    "challenges": "Beradaptasi dengan cepat pada domain teknis baru—seperti pengolahan data spasial KML dan layer AutoCAD DXF—sembari menyeimbangkan perkuliahan, tanggung jawab organisasi, dan tenggat waktu pengerjaan proyek.",
+    "highlights": "Berhasil menyelesaikan dan mengimplementasikan perangkat lunak internal di PT Telkom Akses (Valora Tagging Maps, KML-to-DXF Converter, dan Replace ODP Folder) yang mempermudah dokumentasi aset lapangan, serta membangun dan men-deploy aplikasi web responsif dua bahasa secara mandiri.",
+    "aspirations": "Saya bertujuan untuk terus berkembang menjadi software engineer yang mampu memadukan antarmuka pengguna yang intuitif dengan sistem back-end yang cerdas dan otomatis, sehingga dapat menghadirkan produk digital yang solutif dan berdampak nyata."
+  },
+  
+  "projects": [
+    {
+      "id": 6,
+      "title": "PT Telkom Akses - VALORA (Magang / PKL)",
+      "description": "Rangkaian aplikasi web dan desktop yang dikembangkan selama magang di PT Telkom Akses (Unit SDI) untuk mengoptimalkan pemetaan aset geospasial, konversi CAD, dan standardisasi data ODP.",
+      "image": "img/valora.jpg",
+      "tags": ["TypeScript", "React", "Node.js", "GIS / CAD"],
+      "fullDescription": "Dikembangkan selama magang 4 bulan di unit Survey Drawing and Inventory (SDI) PT Telkom Akses. Saya berkontribusi membangun tiga solusi rekayasa internal untuk mengotomatiskan alur kerja data spasial dan dokumentasi aset telekomunikasi: mengembangkan fitur Tagging Maps pada platform web Valora, membangun frontend untuk aplikasi desktop KML to DXF Converter, serta merancang modul otomatisasi Replace ODP Folder secara mandiri.",
+      "technologies": ["TypeScript", "React", "Node.js", "Express", "KML / GIS", "AutoCAD DXF"],
+      "features": [
+        "Valora (Tagging Maps): Penandaan koordinat berbasis KML dan kapasitas port secara interaktif untuk aset lapangan (ODP, ODC, Tiang, dan Homepass)",
+        "KML to DXF Converter: Pengembangan frontend untuk aplikasi desktop pengonversi data survei spasial menjadi layer AutoCAD DXF untuk As-Built Drawing (ABD)",
+        "Replace ODP Folder: Alat otomatisasi full-stack dengan penelusuran folder rekursif untuk menstandarkan penamaan placemark ODP",
+        "Alur kerja verifikasi geospasial dan pelabelan aset untuk infrastruktur telekomunikasi"
+      ],
+      "links": {
+        "demo": "#",
+        "github": "#"
+      }
+    },
+    {
+      "id": 8,
+      "title": "The Wedding of Rinto & Salsa - Undangan Pernikahan Digital",
+      "description": "Website undangan pernikahan digital animatif dengan tata letak split-screen responsif, dukungan dua bahasa, kontrol musik latar, dan detail acara interaktif.",
+      "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fwedding-of-salsa-rinto.amateur-wo.workers.dev?w=800&h=600",
+      "tags": ["HTML", "CSS", "JavaScript", "UI/UX"],
+      "fullDescription": "Merancang dan mengembangkan aplikasi web undangan pernikahan digital animatif kustom untuk 'The Wedding of Rinto & Salsa'. Dibangun dengan tata letak split-screen responsif untuk tampilan desktop dan mobile, website ini menghadirkan pengalaman interaktif mencakup sampul pembuka animatif, tombol kontrol musik latar, pengalih dua bahasa (ID/EN), hitung mundur acara, peta lokasi, informasi amplop digital, serta konfirmasi RSVP.",
+      "technologies": ["HTML5", "CSS3", "JavaScript", "Cloudflare Workers"],
+      "features": [
+        "Tata letak split-screen responsif yang dioptimalkan untuk perangkat desktop maupun mobile",
+        "Sampul pembuka interaktif ('Buka Undangan') dengan animasi transisi yang halus",
+        "Kontrol pemutar musik latar bawaan dan menu navigasi cepat",
+        "Pengalih dua bahasa (Indonesia & Inggris) untuk kemudahan akses seluruh tamu",
+        "Susunan jadwal acara, peta lokasi interaktif, info hadiah digital, dan ucapan RSVP"
+      ],
+      "links": {
+        "demo": "https://wedding-of-salsa-rinto.amateur-wo.workers.dev",
+        "github": "https://github.com/festianaramaya/wedding-of-salsa-rinto"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Website Portofolio Pribadi (UTS Bahasa Inggris)",
+      "description": "Website portofolio pribadi modern dan responsif yang menampilkan pengalaman, proyek, dan pencapaian saya.",
+      "image": "img/english.jpg",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "fullDescription": "Mengembangkan website portofolio pribadi yang sepenuhnya responsif untuk menyajikan latar belakang, pengalaman, dan pencapaian secara profesional dan menarik secara visual. Website ini dilengkapi navigasi halus dan antarmuka bersih untuk pengalaman pengguna yang optimal.",
+      "technologies": ["HTML", "CSS", "JavaScript", "Bootstrap", "GitHub Pages"],
+      "features": [
+        "Desain responsif untuk perangkat desktop dan mobile",
+        "Bilah navigasi interaktif",
+        "Bagian Tentang Saya, Resume, Proyek, dan Kontak",
+        "Animasi modern dan efek gulir yang halus",
+        "Tautan kontak dan media sosial terintegrasi"
+      ],
+      "links": {
+        "demo": "https://portfolio-festiana.pages.dev/",
+        "github": "https://github.com/festianaramaya/Portfolio"
+      }
+    },
+    {
+      "id": 1,
+      "title": ".feastion - Toko Pakaian Online (UAS UI)",
+      "description": "Website e-commerce sederhana untuk jual beli pakaian dengan fitur katalog produk, keranjang belanja, dan checkout.",
+      "image": "img/uas ui.jpg",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "fullDescription": "Dikembangkan sebagai proyek akhir mata kuliah User Interface (UI). Website ini dirancang untuk memudahkan pengguna menelusuri, memilih, dan membeli pakaian secara online, mencakup katalog produk, detail produk, keranjang belanja, dan simulasi checkout. Sisi admin memungkinkan pengelolaan produk melalui dashboard sederhana.",
+      "technologies": ["HTML", "CSS", "JavaScript", "LocalStorage"],
+      "features": [
+        "Katalog produk berdasarkan kategori",
+        "Halaman detail produk",
+        "Keranjang belanja dengan perhitungan otomatis",
+        "Formulir checkout dan simulasi pembayaran",
+        "Dashboard admin untuk manajemen produk"
+      ],
+      "links": {
+        "demo": "https://festianaramaya.github.io/UI_UAS/",
+        "github": "https://github.com/festianaramaya/UI_UAS"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Meowsome - Website Pecinta Kucing (UTS UI)",
+      "description": "Website khusus pecinta kucing yang menampilkan koleksi produk, panduan perawatan, blog, dan interaksi komunitas.",
+      "image": "img/uts ui.jpg",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "fullDescription": "Dikembangkan sebagai proyek Ujian Tengah Semester (UTS) mata kuliah User Interface (UI). Website ini dirancang bagi para pecinta kucing untuk menjelajahi koleksi produk kucing, membaca panduan perawatan, menikmati artikel blog menarik, dan berinteraksi dengan komunitas.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "features": [
+        "Koleksi produk kebutuhan kucing",
+        "Panduan dan tips perawatan kucing",
+        "Artikel blog interaktif seputar kucing",
+        "Bagian testimoni komunitas",
+        "Desain responsif untuk berbagai perangkat"
+      ],
+      "links": {
+        "demo": "https://festianaramaya.github.io/UI-UTS/",
+        "github": "https://github.com/festianaramaya/UI-UTS"
+      }
+    },
+    {
+      "id": 3,
+      "title": "K3Care - Keselamatan & Kesehatan Kerja (Aplikasi Mobile)",
+      "description": "Aplikasi mobile untuk pelaporan keselamatan kerja, pengingat jam kerja, dan informasi regulasi ketenagakerjaan.",
+      "image": "img/k3care.jpg",
+      "tags": ["Flutter", "Dart", "Mobile App"],
+      "fullDescription": "Dikembangkan sebagai proyek aplikasi mobile yang berfokus pada Keselamatan dan Kesehatan Kerja (K3). Aplikasi ini memudahkan pekerja melaporkan insiden di tempat kerja, menerima pengingat jam kerja dan istirahat, serta mengakses peraturan undang-undang ketenagakerjaan. Dibangun menggunakan Flutter dan Dart untuk Android dan iOS.",
+      "technologies": ["Flutter", "Dart", "Firebase"],
+      "features": [
+        "Sistem pelaporan insiden tempat kerja",
+        "Pengingat jam kerja dan waktu istirahat",
+        "Akses peraturan ketenagakerjaan dan keselamatan kerja",
+        "Dukungan lintas platform (Android & iOS)",
+        "Antarmuka sederhana dan ramah pengguna"
+      ],
+      "links": {
+        "github": "https://github.com/festianaramaya/K3Care"
+      }
+    },
+    {
+      "id": 4,
+      "title": "OurCity - Website Pelaporan Daerah (Framework)",
+      "description": "Platform berbasis web untuk melaporkan dan memantau permasalahan daerah serta progres pembangunan.",
+      "image": "img/ourcity.jpg",
+      "tags": ["CSS", "Pug", "JavaScript", "SCSS", "PHP", "Blade"],
+      "fullDescription": "Dikembangkan sebagai proyek kolaborasi kelompok, OurCity adalah platform pelaporan berbasis web yang memungkinkan warga melaporkan masalah daerah langsung melalui peta interaktif, seperti infrastruktur rusak (jembatan rusak, jalan berlubang). Administrator dapat memperbarui progres proyek pembangunan maupun perbaikan kepada publik.",
+      "technologies": ["CSS", "Pug", "JavaScript", "SCSS", "PHP", "Blade"],
+      "features": [
+        "Pengiriman laporan warga terintegrasi peta",
+        "Unggah foto dan deskripsi kejadian",
+        "Pembaruan progres proyek oleh admin",
+        "Peta interaktif untuk visualisasi laporan dan proyek",
+        "Akses multi-peran (Pengguna & Admin)"
+      ],
+      "links": {
+        "github": "https://github.com/diandrameilaa/ourcity"
+      }
+    }
+  ]
+}
